@@ -3,17 +3,16 @@ import gsap from "gsap";
 
 import AnimatedCounter from "../components/AnimatedCounter";
 import Button from "../components/Button";
-import { words } from "../constants";
 import HeroExperience from "../components/models/hero_models/HeroExperience";
 
 const Hero = () => {
   useGSAP(() => {
     gsap.fromTo(
-      ".hero-text h1",
-      { y: 50, opacity: 0 },
-      { y: 0, opacity: 1, stagger: 0.2, duration: 1, ease: "power2.inOut" }
+      ".hero-text h1, .hero-copy, .hero-availability",
+      { y: 36, opacity: 0 },
+      { y: 0, opacity: 1, stagger: 0.16, duration: 0.9, ease: "power2.out" }
     );
-  });
+  }, []);
 
   return (
     <section id="hero" className="relative overflow-hidden">
@@ -22,48 +21,43 @@ const Hero = () => {
       </div>
 
       <div className="hero-layout">
-        {/* LEFT: Hero Content */}
         <header className="flex flex-col justify-center md:w-full w-screen md:px-20 px-5">
           <div className="flex flex-col gap-7">
-            <div className="hero-text">
-              <h1>
-                Shaping
-                <span className="slide">
-                  <span className="wrapper">
-                    {words.map((word, index) => (
-                      <span
-                        key={index}
-                        className="flex items-center md:gap-3 gap-1 pb-2"
-                      >
-                        <img
-                          src={word.imgPath}
-                          alt="person"
-                          className="xl:size-12 md:size-10 size-7 md:p-2 p-1 rounded-full bg-white-50"
-                        />
-                        <span>{word.text}</span>
-                      </span>
-                    ))}
-                  </span>
-                </span>
-              </h1>
-              <h1>into Real Projects</h1>
-              <h1>that Deliver Results</h1>
+            <div className="hero-availability hero-badge">
+              <span className="inline-block size-2 rounded-full bg-emerald-400 mr-2" />
+              OPEN TO WORK · SOFTWARE ENGINEERING
             </div>
 
-            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Adrian, a developer based in Croatia with a passion for
-              code.
+            <div className="hero-text">
+              <h1>Hey, I’m Vipul.</h1>
+              <h1> I build software</h1>
+              <h1>that gets things done.</h1>
+            </div>
+
+            <p className="hero-copy text-white-50 md:text-xl relative z-10 max-w-2xl">
+              Backend-focused developer who enjoys Python, APIs, databases,
+              Linux, and understanding systems from the inside out. I turn
+              complicated workflows into dependable software.
             </p>
 
-            <Button
-              text="See My Work"
-              className="md:w-80 md:h-16 w-60 h-12"
-              id="counter"
-            />
+            <div className="flex flex-wrap gap-4 items-center">
+              <Button
+                text="Explore my work"
+                className="md:w-80 md:h-16 w-60 h-12"
+                id="counter"
+              />
+              <a
+                href="https://github.com/vipulkmr02"
+                target="_blank"
+                rel="noreferrer"
+                className="text-white-50 hover:text-white underline underline-offset-4"
+              >
+                GitHub ↗
+              </a>
+            </div>
           </div>
         </header>
 
-        {/* RIGHT: 3D Model or Visual */}
         <figure>
           <div className="hero-3d-layout">
             <HeroExperience />
