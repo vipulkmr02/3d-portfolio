@@ -69,7 +69,7 @@ const expCards = [
     review: "Built and maintained production automation and integrations for financial operations.",
     imgPath: "/images/exp1.png",
     logoPath: "/images/logo1.png",
-    title: "Software Automation Engineer · STGI",
+    title: "Software Engineer · Financial Systems — STGI",
     date: "August 2025 — August 2026",
     responsibilities: [
       "Built cash-posting workflows that ingested bank PDF/CSV and SFTP data, reconciled transactions, and posted verified entries to Sage Intacct through its SOAP API.",
