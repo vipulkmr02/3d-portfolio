@@ -6,13 +6,12 @@ const Footer = () => (
       </div>
       <div className="socials">
         <a
-          className="icon"
           href="https://github.com/vipulkmr02"
           target="_blank"
           rel="noreferrer"
-          aria-label="GitHub profile"
+          className="text-white-50 hover:text-white underline underline-offset-4"
         >
-          <img src="/images/linkedin.png" alt="" />
+          GitHub ↗
         </a>
       </div>
       <div className="flex flex-col justify-center">
